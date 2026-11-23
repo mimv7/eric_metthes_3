@@ -187,5 +187,9 @@ def greet_user():
         username = get_new_username(path)
         print(f"Мы запомнили вас, {username}!")
 
-greet_user()
-
+if __name__ == '__main__':
+    greet_user()
+# 10.14
+def get_format_name(first,last):
+    full_name = f'{first.title()} {last.title()}'
+    return full_name
