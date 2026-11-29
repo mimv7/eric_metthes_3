@@ -28,12 +28,26 @@ class AnonymousSurvey:
         for response in self.responses:
             print(f'- {response}')
 
-question = 'what language you learn ?'
-survey_language = AnonymousSurvey(question)
-survey_language.show_question()
-while True:
-    response = input()
-    if response == 'q':
-        break
-    survey_language.store_response(response)
-survey_language.show_results()
+# question = 'what language you learn ?'
+# survey_language = AnonymousSurvey(question)
+# survey_language.show_question()
+# while True:
+#     response = input()
+#     if response == 'q':
+#         break
+#     survey_language.store_response(response)
+# survey_language.show_results()
+
+class Employee:
+    def __init__(self,name,surname,salary):
+        self.name = name
+        self.surname = surname
+        self.salary = salary
+
+    def give_raise(self,bonus=5000):
+        self.salary += bonus
+
+im = Employee('r','m',200)
+im.give_raise()
+print(im.salary)
+
